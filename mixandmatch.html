@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DỆT GAI THÀNH VẢI - MATCH ĐỒ RA VIBE</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+
+<body>
+<!-- ══════════════════ NAV ══════════════════ -->
+<nav id="mainnav">
+    <a href="#hero" class="nav-logo">CƠM TẤM</a>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#work">How it works</a>
+        <a href="#studio">Studio</a>
+        <a href="#product">Products</a>
+        <a href="#contact">Contact</a>
+        <a href="#cta" class="nav-cta">Join Waitlist</a>
+    </div>
+    <div class="nav-menu" onclick="toggleMenu()">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect y="4" width="24" height="2" fill="currentColor"/>
+            <rect y="11" width="24" height="2" fill="currentColor"/>
+            <rect y="18" width="24" height="2" fill="currentColor"/>
+            <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+    </div>
+</nav>
+<main>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section id="hero" class="hero-panel">
+  <div class="hero-copy">
+    <p class="eyebrow">Sustainable style, guided by AI</p>
+      <h1>Mix & match your outfit with durian husk fashion.</h1>
+      <p class="hero-text">Upload your photo and our intelligent styling assistant recommends elegant durian-based pieces that complement your look without overwhelming it.</p>
+      <div class="hero-cta">
+        <a href="#studio" class="btn btn-primary">Start Styling</a>
+        <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+      </div>
+    </div>
+    <div class="hero-frame">
+      <div class="hero-panel-card">
+        <span class="panel-tag">AI Style Studio</span>
+        <h2>Upload your outfit</h2>
+        <p>Let the system analyze color, texture and mood, then suggest durian-inspired garments that feel balanced and refined.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ HOW IT WORKS ══════════════════ -->
+  <section id="how-it-works" class="section-panel">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Design thinking prototype</span>
+        <h2>From your closet photo to curated durian-husk matches.</h2>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <span class="workflow-step">1</span>
+          <h3>Upload your outfit</h3>
+          <p>Provide a photo of your clothing piece so our system can learn the color and style of your current look.</p>
+        </article>
+        <article class="workflow-card">
+          <span class="workflow-step">2</span>
+          <h3>AI recommends matches</h3>
+          <p>Our intelligent engine finds complementary durian husk garments using color harmony and style cues.</p>
+        </article>
+        <article class="workflow-card">
+          <span class="workflow-step">3</span>
+          <h3>Choose your look</h3>
+          <p>Review matched products, preview the vibe, and pick the combinations that feel most elegant.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ STUDIO ══════════════════ -->
+  <section id="studio" class="studio-panel">
+    <div class="container studio-grid">
+      <div class="studio-intro reveal">
+        <span class="eyebrow">Style Studio</span>
+        <h2>Upload your photo and let AI build the perfect match.</h2>
+        <p>We keep the experience calm and elegant — the recommendations complement your outfit instead of competing with it.</p>
+      </div>
+      <div class="studio-card reveal">
+        <div class="upload-box" id="uploadBox">
+        <div>
+          <p class="upload-title">Upload your outfit photo</p>
+          <p class="upload-hint">PNG or JPG image of the clothing piece you want to style.</p>
+        </div>
+        <input type="file" id="outfitInput" accept="image/*">
+      </div>
+      <label class="mood-field">
+        <span>Describe the look or occasion</span>
+        <input type="text" id="moodInput" placeholder="e.g. minimalist work set, soft city dress">
+      </label>
+
+          <button class="btn btn-primary btn-full" id="recommendBtn">Generate AI Match</button>
+        </div>
+
+        <div class="preview-card reveal" id="previewCard">
+          <div class="preview-image" id="previewImage">Your uploaded outfit preview</div>
+          <div class="preview-details">
+            <h3>Style snapshot</h3>
+            <p id="styleSummary" aria-live="polite">Upload an outfit photo to receive personalized recommendations that are gentle, elegant, and style-aware.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section-panel">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Recommended products</span>
+          <h2>Durian husk pieces that match your outfit.</h2>
+        </div>
+        <div class="recommendations-grid" id="recommendations">
+          <article class="product-card">
+            <div class="product-swatch swatch-green"></div>
+            <h3>Husk Knit Jacket</h3>
+            <p>A subtle structured layer that blends with earthy and natural tones.</p>
+          </article>
+          <article class="product-card">
+            <div class="product-swatch swatch-beige"></div>
+            <h3>Beige Weave Blouse</h3>
+            <p>Light, refined, and easy to pair with both warm and soft palettes.</p>
+          </article>
+          <article class="product-card">
+            <div class="product-swatch swatch-cream"></div>
+            <h3>Cream Scarf</h3>
+            <p>An elegant drape that warms cool looks and brightens muted outfits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-panel section-contact">
+      <div class="container contact-grid reveal">
+        <div>
+          <span class="eyebrow">Elegant AI</span>
+          <h2>Embed style recommendations without overwhelming your customer.</h2>
+          <p>The prototype focuses on simplicity and trust. Suggestions are soft, supportive and tuned to the uploaded outfit.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Try the prototype now</h3>
+          <p>Upload one photo and receive style-confirmed recommendations in seconds.</p>
+          <a href="#studio" class="btn btn-secondary btn-full">Start styling</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Durian Mix & Match. Crafted for sustainable styling.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="javascript" defer></script>
+</body>
+</html>
